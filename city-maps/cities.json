@@ -9,7 +9,7 @@
   "lon": 31.3785,
   "gz_size": 5747228,
   "b64_size": 7662972,
-  "parts": 1
+  "parts": 2
  },
  {
   "id": "cairo",
@@ -21,7 +21,7 @@
   "lon": 31.2357,
   "gz_size": 28566393,
   "b64_size": 38088524,
-  "parts": 3
+  "parts": 8
  },
  {
   "id": "alexandria",
@@ -33,7 +33,7 @@
   "lon": 29.9187,
   "gz_size": 5861169,
   "b64_size": 7814892,
-  "parts": 1
+  "parts": 2
  },
  {
   "id": "tanta",
@@ -45,7 +45,7 @@
   "lon": 31.0004,
   "gz_size": 4850065,
   "b64_size": 6466756,
-  "parts": 1
+  "parts": 2
  },
  {
   "id": "zagazig",
@@ -57,7 +57,7 @@
   "lon": 31.502,
   "gz_size": 4860862,
   "b64_size": 6481152,
-  "parts": 1
+  "parts": 2
  },
  {
   "id": "portsaid",
@@ -225,7 +225,7 @@
   "lon": 31.0106,
   "gz_size": 3650726,
   "b64_size": 4867636,
-  "parts": 1
+  "parts": 2
  },
  {
   "id": "benha",
@@ -237,7 +237,7 @@
   "lon": 31.1837,
   "gz_size": 4394280,
   "b64_size": 5859040,
-  "parts": 1
+  "parts": 2
  },
  {
   "id": "damietta",
