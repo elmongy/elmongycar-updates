@@ -1,7 +1,7 @@
 {
-  "versionCode": 135,
-  "versionName": "0.82.53",
+  "versionCode": 137,
+  "versionName": "0.82.55",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1Ed1ammq_TcRqhwUMiitUNzKA6frlAH2m&export=download&confirm=t",
-  "sha256": "5a6cd281892d17537512176479ceacb799450ec2017c69638dc202b9b815c492",
-  "notes": "الإعدادات وكل دواخلها زي الصور المعتمدة بالظبط، شيلنا توكلت على الله من البداية، الوقت على المنصورة، شيلنا القرآن ومخلفاته، إصلاح حركة العربية على الخريطة والرادارات"
+  "sha256": "264e40e55e8a1d3fa8daf872a4ce45bbf603c18349d3fcbccde003041787d70a",
+  "notes": "إضافة 10 ثيمات: دربي، فخامة، مدار، فسيفساء، مشغّلي، مدار الأرض، لؤلؤة، قمر، سيارتي، سهيل — مع إصلاحات الإعدادات زي الصور المعتمدة"
 }
