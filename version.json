@@ -3,5 +3,5 @@
   "versionName": "0.82.57",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1Ed1ammq_TcRqhwUMiitUNzKA6frlAH2m&export=download&confirm=t",
   "sha256": "985b95f000b9f0a36f027cfd297d0b5e884b7ac8e48f3a7c69dcd7309a3f1143",
-  "notes": "حركة المشغل ثابتة، موجة الصوت تتحرك ببطء، إصلاح قص أيقونات الإعدادات بهوامش داخلية"
+  "notes": "player fixed, slow wave, settings icons uncropped"
 }
