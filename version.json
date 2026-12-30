@@ -1,7 +1,7 @@
 {
-  "versionCode": 139,
-  "versionName": "0.82.57",
+  "versionCode": 140,
+  "versionName": "0.82.58",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1Ed1ammq_TcRqhwUMiitUNzKA6frlAH2m&export=download&confirm=t",
-  "sha256": "985b95f000b9f0a36f027cfd297d0b5e884b7ac8e48f3a7c69dcd7309a3f1143",
-  "notes": "player fixed, slow wave, settings icons uncropped"
+  "sha256": "537cc13cb5c5f03acea80dfcaeebe6eab9a57c7cd43f13c266d529964bdab814",
+  "notes": "player fixed slow wave settings uncropped BT AVRCP passthrough gauge derived speed CREMA library"
 }
