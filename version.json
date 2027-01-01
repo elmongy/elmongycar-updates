@@ -1,7 +1,7 @@
 {
-  "versionCode": 147,
-  "versionName": "0.82.65",
+  "versionCode": 148,
+  "versionName": "0.82.66",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1Ed1ammq_TcRqhwUMiitUNzKA6frlAH2m&export=download&confirm=t",
-  "sha256": "0ba789ceccce45fb35e8c8e9b473dabb1ca66947401309030520dd7753a3941c",
-  "notes": "BT wheel map radar diagnostics routing follow and Tesla fixes"
+  "sha256": "850f178a991ceea208b6b33dc11da9e0da953a50a55f8d46c73ae68c2f472f5f",
+  "notes": "Seasons theme (day/night, season colour from Settings) + colour cards for every theme in Settings"
 }
