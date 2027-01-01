@@ -1,7 +1,7 @@
 {
-  "versionCode": 148,
-  "versionName": "0.82.66",
+  "versionCode": 149,
+  "versionName": "0.82.67",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1Ed1ammq_TcRqhwUMiitUNzKA6frlAH2m&export=download&confirm=t",
-  "sha256": "b4855bf7c12fc4048bdb3a93489267bc602dc0c8f2e63e243a765aeb931f7f89",
-  "notes": "Seasons theme (day/night, season colour from Settings) + colour cards for every theme in Settings"
+  "sha256": "1708cd41b8f69b02a79c442faf622fe5a31102059ee5b186f97650d89382927b",
+  "notes": "GPS only every 1s, marker/camera direct on each fix, no smoothing/snap/filters, follow returns 10s after last touch"
 }
