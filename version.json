@@ -1,7 +1,7 @@
 {
-  "versionCode": 146,
-  "versionName": "0.82.64",
+  "versionCode": 147,
+  "versionName": "0.82.65",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1Ed1ammq_TcRqhwUMiitUNzKA6frlAH2m&export=download&confirm=t",
-  "sha256": "755907a64ef4415a33031da7203fb02a4d368f926621810195b5cc2ca8f34bec",
-  "notes": "embedded BT wheel map radar diagnostics and routing fixes"
+  "sha256": "0ba789ceccce45fb35e8c8e9b473dabb1ca66947401309030520dd7753a3941c",
+  "notes": "BT wheel map radar diagnostics routing follow and Tesla fixes"
 }
