@@ -1,7 +1,7 @@
 {
-  "versionCode": 142,
-  "versionName": "0.82.60",
+  "versionCode": 143,
+  "versionName": "0.82.61",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1Ed1ammq_TcRqhwUMiitUNzKA6frlAH2m&export=download&confirm=t",
-  "sha256": "5bd9dabb9f82c5372a2da44ae4bdfb8d5be45bf7fb991ed2cda0cfeaf089f7be",
-  "notes": "crema playlist scroll seek 10s update button speed gauge fix complete settings per-theme white black auto trip card trip end notice themed notifications live preview"
+  "sha256": "462713a741e65793224bca44dc99674f69a0f7bb730d4a9e85defe82f61d08dd",
+  "notes": "update row downloads big update button notice card crema list auto-fill default trip card wifi top button"
 }
