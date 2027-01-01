@@ -1,7 +1,7 @@
 {
-  "versionCode": 145,
-  "versionName": "0.82.63",
+  "versionCode": 146,
+  "versionName": "0.82.64",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1Ed1ammq_TcRqhwUMiitUNzKA6frlAH2m&export=download&confirm=t",
-  "sha256": "e5210548aae42533f0785153b77a57f95539ef0181492ce9e5e52b1e3eef20d0",
-  "notes": "mintmark orange theme: KPI cards, real map, dark player"
+  "sha256": "755907a64ef4415a33031da7203fb02a4d368f926621810195b5cc2ca8f34bec",
+  "notes": "embedded BT wheel map radar diagnostics and routing fixes"
 }
