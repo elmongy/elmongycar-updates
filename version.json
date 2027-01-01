@@ -1,7 +1,7 @@
 {
-  "versionCode": 141,
-  "versionName": "0.82.59",
+  "versionCode": 142,
+  "versionName": "0.82.60",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1Ed1ammq_TcRqhwUMiitUNzKA6frlAH2m&export=download&confirm=t",
-  "sha256": "3eb14e8289d7bfeaf6fd079e8315bd731bcf5d142f710c59cc67af2b98249512",
-  "notes": "crema theme playlist notification flowing speed song progress library rows settings gear fix"
+  "sha256": "5bd9dabb9f82c5372a2da44ae4bdfb8d5be45bf7fb991ed2cda0cfeaf089f7be",
+  "notes": "crema playlist scroll seek 10s update button speed gauge fix complete settings per-theme white black auto trip card trip end notice themed notifications live preview"
 }
