@@ -1,7 +1,7 @@
 {
-  "versionCode": 144,
-  "versionName": "0.82.62",
+  "versionCode": 145,
+  "versionName": "0.82.63",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1Ed1ammq_TcRqhwUMiitUNzKA6frlAH2m&export=download&confirm=t",
-  "sha256": "2e88d4809727a00546150b53271acad459bff67a5febeedc39eb5c2fb487dd2b",
-  "notes": "gauge shape picker on gauge, old gauge settings removed, columns theme, bluetooth player and steering fix"
+  "sha256": "1d7334c0ead1b4b8875480ff51ea614cab4dfa42f9ab288d0c62b3f9221c2b43",
+  "notes": "mintmark orange theme: KPI cards, real map, dark player"
 }
