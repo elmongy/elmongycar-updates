@@ -1,7 +1,7 @@
 {
-  "versionCode": 150,
-  "versionName": "0.82.68",
+  "versionCode": 151,
+  "versionName": "0.82.69",
   "apkUrl": "https://drive.usercontent.google.com/download?id=1Ed1ammq_TcRqhwUMiitUNzKA6frlAH2m&export=download&confirm=t",
-  "sha256": "d9de21202d1d7ae29562e9827a91176c1e717ce39d010e01dc99d5f87d72e674",
-  "notes": "new liquid glass theme: translucent glass cards over coloured ground, player left, map centre, gauge and Maghrib right, glass dock, colour cards and white/black/auto in settings"
+  "sha256": "af85e133840cbdb68fb7267555e4267872ad5cfd08f12a62dde1b0ff9227b470",
+  "notes": "new gauge shapes in gauge picker: segments, dual ring, wave, KPI card - tap the gauge in any theme, same size as theme gauge, theme colours"
 }
